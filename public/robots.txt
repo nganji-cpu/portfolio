@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# TODO: Add Sitemap: https://your-domain.vercel.app/sitemap.xml once deployed.
